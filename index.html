@@ -1,0 +1,205 @@
+
+<div style="position:relative; width:100%; height:600px; overflow:hidden; background:#0a0a0a; border-radius:12px; font-family:'DM Sans',Arial,sans-serif;">
+
+<canvas id="sc" style="position:absolute;top:0;left:0;width:100%;height:100%;pointer-events:none;z-index:10;"></canvas>
+<svg id="arr" viewBox="0 0 20 20" style="position:absolute;pointer-events:none;z-index:11;width:20px;height:20px;transform:translate(-2px,-2px);display:none;"><path d="M4 2L16 10L10 11L8 18L4 2Z" fill="white" stroke="#333" stroke-width="0.8"/></svg>
+
+<nav style="background:#0a0a0a;padding:0 28px;height:56px;display:flex;align-items:center;justify-content:space-between;border-bottom:1px solid rgba(255,255,255,0.06);position:relative;z-index:5;">
+  <div style="font-family:Arial Black,sans-serif;font-size:1.8rem;color:#F4A11D;font-weight:900;letter-spacing:-0.03em;">vue</div>
+  <div style="display:flex;gap:24px;">
+    <span style="font-size:11px;font-weight:700;letter-spacing:0.1em;text-transform:uppercase;color:#F4A11D;">What's On</span>
+    <span style="font-size:11px;font-weight:700;letter-spacing:0.1em;text-transform:uppercase;color:rgba(255,255,255,0.4);">Trailers</span>
+    <span style="font-size:11px;font-weight:700;letter-spacing:0.1em;text-transform:uppercase;color:rgba(255,255,255,0.4);">Coming Soon</span>
+    <span style="font-size:11px;font-weight:700;letter-spacing:0.1em;text-transform:uppercase;color:rgba(255,255,255,0.4);">Families</span>
+    <span style="font-size:11px;font-weight:700;letter-spacing:0.1em;text-transform:uppercase;color:rgba(255,255,255,0.4);">Gift Cards</span>
+  </div>
+</nav>
+
+<div style="position:relative;height:320px;background:linear-gradient(135deg,#1a0800 0%,#0a0a0a 70%);overflow:hidden;">
+  <div style="position:absolute;right:60px;top:50%;transform:translateY(-50%);text-align:center;">
+    <div style="font-size:10px;letter-spacing:0.2em;text-transform:uppercase;color:rgba(255,255,255,0.5);margin-bottom:10px;">Breathtaking Colour. Next Level 3D Sound.</div>
+    <div style="font-family:Arial Black,sans-serif;font-size:42px;line-height:1;color:#fff;margin-bottom:8px;font-weight:900;">MAKE THE<br>MOMENT<br>EPIC</div>
+    <div style="font-size:16px;color:rgba(255,255,255,0.4);font-weight:700;">BY <span style="color:#F4A11D;">VUE</span></div>
+  </div>
+  <div style="position:absolute;bottom:0;left:0;right:0;height:64px;background:rgba(0,0,0,0.85);display:flex;align-items:center;justify-content:space-between;padding:0 28px;">
+    <div style="display:flex;align-items:center;gap:12px;">
+      <div style="width:36px;height:36px;background:rgba(255,255,255,0.12);border-radius:50%;display:flex;align-items:center;justify-content:center;color:#fff;font-size:12px;">▶</div>
+      <div>
+        <div style="font-family:Arial Black,sans-serif;font-size:15px;color:#fff;font-weight:900;letter-spacing:0.05em;">MICHAEL <span style="background:#F4A11D;color:#000;font-size:9px;padding:2px 5px;font-weight:700;vertical-align:middle;margin-left:4px;">12A</span></div>
+        <div style="font-size:10px;color:rgba(255,255,255,0.45);margin-top:2px;">Now Showing At Your Local Vue</div>
+      </div>
+    </div>
+    <div style="border:2px solid #fff;color:#fff;font-size:10px;font-weight:700;letter-spacing:0.15em;text-transform:uppercase;padding:10px 22px;">BOOK NOW</div>
+  </div>
+</div>
+
+<div style="background:#111;height:44px;display:flex;align-items:center;justify-content:space-between;padding:0 28px;border-bottom:1px solid rgba(255,255,255,0.06);">
+  <span style="font-size:12px;color:rgba(255,255,255,0.6);">London — West End (Leicester Square) ⌄</span>
+  <div style="display:flex;gap:20px;">
+    <span style="font-size:10px;color:rgba(255,255,255,0.3);letter-spacing:0.08em;text-transform:uppercase;">About</span>
+    <span style="font-size:10px;color:rgba(255,255,255,0.3);letter-spacing:0.08em;text-transform:uppercase;">Getting Here</span>
+    <span style="font-size:10px;color:rgba(255,255,255,0.3);letter-spacing:0.08em;text-transform:uppercase;">Accessibility</span>
+  </div>
+</div>
+
+<div style="background:#0d0d0d;padding:12px 28px;display:flex;gap:6px;border-bottom:1px solid rgba(255,255,255,0.05);">
+  <div style="background:#F4A11D;color:#000;font-size:11px;font-weight:700;padding:6px 14px;">Today</div>
+  <div style="color:rgba(255,255,255,0.35);font-size:11px;font-weight:600;padding:6px 14px;">Tomorrow</div>
+  <div style="color:rgba(255,255,255,0.35);font-size:11px;font-weight:600;padding:6px 14px;">Sun</div>
+  <div style="color:rgba(255,255,255,0.35);font-size:11px;font-weight:600;padding:6px 14px;">Mon</div>
+  <div style="color:rgba(255,255,255,0.35);font-size:11px;font-weight:600;padding:6px 14px;">Tue</div>
+</div>
+
+<div id="cat-banner" style="position:absolute;bottom:0;left:0;right:0;z-index:20;background:#0A0A0A;border-top:5px solid transparent;border-image:repeating-linear-gradient(to right,#D7001E 0,#D7001E 20px,#FAFAF8 20px,#FAFAF8 40px) 5;padding:13px 20px;display:flex;align-items:center;justify-content:space-between;gap:16px;transform:translateY(100%);transition:transform 0.6s cubic-bezier(0.34,1.56,0.64,1);">
+  <div style="display:flex;align-items:center;gap:12px;">
+    <svg width="36" height="54" viewBox="0 0 36 54" xmlns="http://www.w3.org/2000/svg">
+      <ellipse cx="18" cy="49" rx="16" ry="4.5" fill="#FAFAF8"/>
+      <clipPath id="hc"><rect x="7" y="6" width="22" height="43" rx="2"/></clipPath>
+      <rect x="7" y="6" width="22" height="43" rx="2" fill="#FAFAF8"/>
+      <rect x="7" y="6"  width="22" height="11" clip-path="url(#hc)" fill="#D7001E"/>
+      <rect x="7" y="28" width="22" height="11" clip-path="url(#hc)" fill="#D7001E"/>
+      <rect x="7" y="44" width="22" height="5"  clip-path="url(#hc)" fill="#D7001E"/>
+      <rect x="7" y="42" width="22" height="5" fill="#0A0A0A"/>
+      <rect x="10" y="1" width="16" height="8" rx="2" fill="#FAFAF8"/>
+      <rect x="10" y="1" width="16" height="4" rx="2" fill="#D7001E"/>
+    </svg>
+    <div>
+      <div style="font-family:Arial Black,sans-serif;font-size:15px;color:#FAFAF8;font-weight:900;margin-bottom:3px;">Oh, don't mind that.</div>
+      <div style="font-size:12px;color:rgba(255,255,255,0.5);font-style:italic;">That's just my scarf. &nbsp;<span style="color:#D7001E;font-style:normal;font-weight:700;">— The Cat</span> &nbsp; In cinemas <span style="color:#fff;font-style:normal;">6 Nov 2026</span></div>
+    </div>
+  </div>
+  <button id="diss" style="background:#D7001E;color:#fff;border:none;font-size:10px;font-weight:700;letter-spacing:0.15em;text-transform:uppercase;padding:11px 18px;white-space:nowrap;">Fine. Take it back.</button>
+</div>
+
+<script>
+(function(){
+  var container = document.currentScript.closest('[style*="height:600px"]') || document.currentScript.parentElement;
+  var canvas = container.querySelector('#sc');
+  var arrow = container.querySelector('#arr');
+  var banner = container.querySelector('#cat-banner');
+  var dissBtn = container.querySelector('#diss');
+  var ctx = canvas.getContext('2d');
+  var W, H;
+  function resize(){
+    var r = canvas.getBoundingClientRect();
+    W = canvas.width = r.width;
+    H = canvas.height = r.height;
+  }
+  resize();
+  window.addEventListener('resize', resize);
+
+  var mx = 300, my = 200;
+  var dismissed = false;
+
+  container.addEventListener('mousemove', function(e){
+    var r = canvas.getBoundingClientRect();
+    mx = e.clientX - r.left;
+    my = e.clientY - r.top;
+    arrow.style.display = 'block';
+    arrow.style.left = e.clientX + 'px';
+    arrow.style.top = e.clientY + 'px';
+  });
+  container.addEventListener('mouseleave', function(){
+    arrow.style.display = 'none';
+  });
+
+  var N = 26, D = 13;
+  var nodes = [];
+  for(var i=0;i<N;i++) nodes.push({x:300,y:200+i*D});
+
+  setTimeout(function(){ banner.style.transform='translateY(0)'; }, 900);
+
+  function update(){
+    if(dismissed) return;
+    nodes[0].x += (mx - nodes[0].x) * 0.32;
+    nodes[0].y += (my - nodes[0].y) * 0.32;
+    for(var i=1;i<N;i++){
+      var dx=nodes[i].x-nodes[i-1].x, dy=nodes[i].y-nodes[i-1].y;
+      var dist=Math.sqrt(dx*dx+dy*dy)||1;
+      var diff=(dist-D)/dist;
+      nodes[i].x -= dx*diff*0.5;
+      nodes[i].y -= dy*diff*0.5;
+      nodes[i].y += 0.07;
+    }
+  }
+
+  function draw(){
+    ctx.clearRect(0,0,W,H);
+    if(dismissed||nodes.length<2) return;
+    var L=[],R=[];
+    for(var i=0;i<N;i++){
+      var dx,dy;
+      if(i===0){dx=nodes[1].x-nodes[0].x;dy=nodes[1].y-nodes[0].y;}
+      else if(i===N-1){dx=nodes[i].x-nodes[i-1].x;dy=nodes[i].y-nodes[i-1].y;}
+      else{dx=nodes[i+1].x-nodes[i-1].x;dy=nodes[i+1].y-nodes[i-1].y;}
+      var len=Math.sqrt(dx*dx+dy*dy)||1;
+      var nx=-dy/len,ny=dx/len;
+      var tp=0.35+0.65*(i/(N-1));
+      var hw=8*tp;
+      L.push({x:nodes[i].x+nx*hw,y:nodes[i].y+ny*hw});
+      R.push({x:nodes[i].x-nx*hw,y:nodes[i].y-ny*hw});
+    }
+    ctx.save();
+    ctx.beginPath();
+    ctx.moveTo(L[0].x,L[0].y);
+    for(var i=1;i<N;i++) ctx.lineTo(L[i].x,L[i].y);
+    for(var i=N-1;i>=0;i--) ctx.lineTo(R[i].x,R[i].y);
+    ctx.closePath();
+    ctx.clip();
+    ctx.fillStyle='#FAFAF8'; ctx.fill();
+    var dist=0;
+    for(var i=0;i<N-1;i++){
+      var seg=Math.sqrt(Math.pow(nodes[i+1].x-nodes[i].x,2)+Math.pow(nodes[i+1].y-nodes[i].y,2));
+      if(Math.floor(dist/10)%2===0){
+        ctx.beginPath();
+        ctx.moveTo(L[i].x,L[i].y);
+        ctx.lineTo(L[i+1].x,L[i+1].y);
+        ctx.lineTo(R[i+1].x,R[i+1].y);
+        ctx.lineTo(R[i].x,R[i].y);
+        ctx.closePath();
+        ctx.fillStyle='#D7001E'; ctx.fill();
+      }
+      dist+=seg;
+    }
+    ctx.restore();
+    ctx.beginPath();
+    ctx.moveTo(L[0].x,L[0].y);
+    for(var i=1;i<N;i++) ctx.lineTo(L[i].x,L[i].y);
+    for(var i=N-1;i>=0;i--) ctx.lineTo(R[i].x,R[i].y);
+    ctx.closePath();
+    ctx.strokeStyle='rgba(0,0,0,0.2)'; ctx.lineWidth=1; ctx.stroke();
+    var last=nodes[N-1],slast=nodes[N-2];
+    var fdx=last.x-slast.x,fdy=last.y-slast.y;
+    var fl=Math.sqrt(fdx*fdx+fdy*fdy)||1;
+    var fnx=-fdy/fl,fny=fdx/fl;
+    for(var f=-3;f<=3;f++){
+      ctx.beginPath();
+      ctx.moveTo(last.x+fnx*f*3,last.y+fny*f*3);
+      ctx.lineTo(last.x+fnx*f*3+fdx/fl*14,last.y+fny*f*3+fdy/fl*14);
+      ctx.strokeStyle=f%2===0?'#D7001E':'#FAFAF8';
+      ctx.lineWidth=2.5; ctx.lineCap='round'; ctx.stroke();
+    }
+  }
+
+  function loop(){ update(); draw(); requestAnimationFrame(loop); }
+  loop();
+
+  dissBtn.addEventListener('click', function(){
+    var t=0;
+    var fly=setInterval(function(){
+      t++;
+      for(var i=0;i<N;i++){
+        nodes[i].x+=(W+80-nodes[i].x)*0.18;
+        nodes[i].y+=(-80-nodes[i].y)*0.14;
+      }
+      if(t>28){
+        clearInterval(fly);
+        dismissed=true;
+        banner.style.transform='translateY(100%)';
+        ctx.clearRect(0,0,W,H);
+      }
+    },16);
+  });
+})();
+</script>
+</div>
